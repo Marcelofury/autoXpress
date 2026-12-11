@@ -28,15 +28,6 @@ public class Supplier {
     @Column(length = 120)
     private String email;
 
-    @Column(length = 200)
-    private String address;
-
-    @Column(nullable = false)
-    private Boolean active = true;
-
-    @Column(name = "created_at")
-    private LocalDateTime createdAt = LocalDateTime.now();
-
     public Supplier() {
 
     }
@@ -79,30 +70,6 @@ public class Supplier {
 
     public void setEmail(String email) {
         this.email = email;
-    }
-
-    public String getAddress() {
-        return address;
-    }
-
-    public void setAddress(String address) {
-        this.address = address;
-    }
-
-    public Boolean getActive() {
-        return active;
-    }
-
-    public void setActive(Boolean active) {
-        this.active = active;
-    }
-
-    public LocalDateTime getCreatedAt() {
-        return createdAt;
-    }
-
-    public void setCreatedAt(LocalDateTime createdAt) {
-        this.createdAt = createdAt;
     }
 
     public Integer getSupplierId() {

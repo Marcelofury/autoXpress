@@ -11,7 +11,7 @@ import java.math.BigDecimal;
 public class ClinicJobItem {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "job_item_id")
+    @Column(name = "item_id")
     private Integer jobItemId;
 
     @ManyToOne(fetch = FetchType.LAZY)

@@ -59,7 +59,7 @@ public class SaleService {
             throw new IllegalArgumentException("Deferred sale needs a due date");
 
         Sale sale = new Sale();
-        sale.setSaleNo("SAL-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss")));
+        sale.setSaleNo("SAL-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmssSSS")) + "-" + (System.nanoTime() % 100000));
         sale.setCustomer(customer); sale.setPaymentMode(req.paymentMode());
         sale.setSubtotal(subtotal); sale.setDiscount(discount); sale.setTotal(total);
         sale.setAmountPaid(paid); sale.setBalance(total.subtract(paid));

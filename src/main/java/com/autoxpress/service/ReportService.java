@@ -27,7 +27,6 @@ public class ReportService {
             Map<String, Object> row = new LinkedHashMap<>();
             row.put("productId", p.getProductId()); row.put("sku", p.getSku()); row.put("name", p.getName());
             row.put("quantityOnHand", onHand); row.put("reorderLevel", p.getReorderLevel());
-            row.put("avgCostUgx", inv == null ? null : inv.getAvgCostUgx());
             return row;
         }).filter(m -> ((Integer) m.get("quantityOnHand")) <= ((Integer) m.get("reorderLevel"))).toList();
     }

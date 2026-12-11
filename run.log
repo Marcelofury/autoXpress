@@ -1,0 +1,107 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24849 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------< com.autoxpress:autoxpress-api >--------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.2.0:run (default-cli) > test-compile @ autoxpress-api >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ autoxpress-api ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ autoxpress-api ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 63 source files with javac [debug parameters release 25] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ autoxpress-api ---
+[INFO] skip non existing resourceDirectory C:\Users\USER\autoxpress-api\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ autoxpress-api ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 25] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:4.2.0:run (default-cli) < test-compile @ autoxpress-api <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.2.0:run (default-cli) @ autoxpress-api ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-11T20:43:06.610+03:00  INFO 25628 --- [autoxpress-api] [           main] c.autoxpress.AutoxpressApiApplication    : Starting AutoxpressApiApplication using Java 25.0.4.1 with PID 25628 (C:\Users\USER\autoxpress-api\target\classes started by USER in C:\Users\USER\autoxpress-api)
+2026-12-11T20:43:06.612+03:00  INFO 25628 --- [autoxpress-api] [           main] c.autoxpress.AutoxpressApiApplication    : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T20:43:07.446+03:00  INFO 25628 --- [autoxpress-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T20:43:07.554+03:00  INFO 25628 --- [autoxpress-api] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 99 ms. Found 13 JPA repository interfaces.
+2026-12-11T20:43:08.168+03:00  INFO 25628 --- [autoxpress-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-11T20:43:08.183+03:00  INFO 25628 --- [autoxpress-api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T20:43:08.183+03:00  INFO 25628 --- [autoxpress-api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T20:43:08.251+03:00  INFO 25628 --- [autoxpress-api] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1565 ms
+2026-12-11T20:43:08.455+03:00  INFO 25628 --- [autoxpress-api] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T20:43:08.505+03:00  INFO 25628 --- [autoxpress-api] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-11T20:43:08.981+03:00  INFO 25628 --- [autoxpress-api] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T20:43:09.019+03:00  INFO 25628 --- [autoxpress-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T20:43:09.427+03:00  INFO 25628 --- [autoxpress-api] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@430aae8e
+2026-12-11T20:43:09.429+03:00  INFO 25628 --- [autoxpress-api] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T20:43:09.532+03:00  INFO 25628 --- [autoxpress-api] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/autoxpress]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.7.1
+	Default catalog/schema: autoxpress/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T20:43:10.947+03:00  INFO 25628 --- [autoxpress-api] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T20:43:11.059+03:00  INFO 25628 --- [autoxpress-api] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T20:43:11.146+03:00  INFO 25628 --- [autoxpress-api] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-11T20:43:12.802+03:00  INFO 25628 --- [autoxpress-api] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-11T20:43:12.812+03:00  INFO 25628 --- [autoxpress-api] [           main] c.autoxpress.AutoxpressApiApplication    : Started AutoxpressApiApplication in 6.683 seconds (process running for 7.175)
+2026-12-11T20:43:23.792+03:00  INFO 25628 --- [autoxpress-api] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T20:43:23.792+03:00  INFO 25628 --- [autoxpress-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T20:43:23.793+03:00  INFO 25628 --- [autoxpress-api] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+Hibernate: 
+    select
+        p1_0.product_id,
+        p1_0.active,
+        p1_0.brand,
+        p1_0.category_id,
+        p1_0.name,
+        p1_0.product_type,
+        p1_0.reorder_level,
+        p1_0.resale_price,
+        p1_0.size_spec,
+        p1_0.sku,
+        p1_0.unit,
+        p1_0.vehicle_type 
+    from
+        product p1_0 
+    where
+        p1_0.active=true 
+    order by
+        p1_0.name
+[INFO] ------------------------------------------------------------------------
+[ERROR] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  02:36 min
+[INFO] Finished at: 2026-12-11T20:45:35+03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.2.0:run (default-cli) on project autoxpress-api: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

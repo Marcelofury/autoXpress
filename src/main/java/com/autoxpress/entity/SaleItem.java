@@ -8,7 +8,7 @@ import java.math.BigDecimal;
 public class SaleItem {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "sale_item_id")
+    @Column(name = "item_id")
     private Integer saleItemId;
 
     @ManyToOne(fetch = FetchType.LAZY)

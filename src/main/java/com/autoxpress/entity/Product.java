@@ -41,9 +41,6 @@ public class Product {
     private BigDecimal resalePrice = BigDecimal.ZERO;
     private Boolean active = true;
 
-    @Column(name = "created_at")
-    private LocalDateTime createdAt = LocalDateTime.now();
-
     public Product() {
 
     }
@@ -146,11 +143,4 @@ public class Product {
         this.active = active;
     }
 
-    public LocalDateTime getCreatedAt() {
-        return createdAt;
-    }
-
-    public void setCreatedAt(LocalDateTime createdAt) {
-        this.createdAt = createdAt;
-    }
 }

@@ -27,6 +27,7 @@ public class ProductService {
         this.inventoryRepository = inventoryRepository;
     }
 
+    @Transactional(readOnly = true)
     public List<ProductResponse> list(String q) {
         List<Product> products = (q == null || q.isBlank())
                 ? productRepository.findByActiveTrueOrderByNameAsc()
@@ -59,7 +60,6 @@ public class ProductService {
         Inventory inv = new Inventory();
         inv.setProduct(saved);
         inv.setQuantityOnHand(0);
-        inv.setAvgCostUgx(BigDecimal.ZERO);
         inventoryRepository.save(inv);
 
         return toResponse(saved);

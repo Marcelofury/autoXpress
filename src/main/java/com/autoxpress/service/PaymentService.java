@@ -33,7 +33,7 @@ public class PaymentService {
         User user = req.receivedBy() == null ? null : userRepository.findById(req.receivedBy()).orElse(null);
         Payment p = new Payment();
         p.setSale(sale); p.setAmount(req.amount()); p.setMethod(req.method() == null ? "CASH" : req.method());
-        p.setReference(req.reference()); p.setReceivedBy(user); p.setNote(req.note());
+        p.setReceivedBy(user); p.setNote(req.note());
         Payment saved = paymentRepository.save(p);
 
         BigDecimal newPaid = sale.getAmountPaid().add(req.amount());
@@ -42,6 +42,6 @@ public class PaymentService {
         else if (newPaid.compareTo(sale.getTotal()) >= 0) sale.setStatus("PAID");
         else sale.setStatus("PARTIAL");
         saleRepository.save(sale);
-        return new PaymentResponse(saved.getPaymentId(), sale.getSaleId(), saved.getAmount(), saved.getMethod(), saved.getReference(), saved.getNote());
+        return new PaymentResponse(saved.getPaymentId(), sale.getSaleId(), saved.getAmount(), saved.getMethod(), saved.getNote());
     }
 }

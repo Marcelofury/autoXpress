@@ -36,7 +36,7 @@ public class ClinicService {
         BigDecimal partsTotal = BigDecimal.ZERO;
 
         ClinicJob job = new ClinicJob();
-        job.setJobNo("JOB-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmss")));
+        job.setJobNo("JOB-" + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMddHHmmssSSS")) + "-" + (System.nanoTime() % 100000));
         job.setCustomer(customer); job.setVehiclePlate(req.vehiclePlate()); job.setVehicleModel(req.vehicleModel());
         job.setServiceType(req.serviceType()); job.setDescription(req.description()); job.setLaborFee(labor);
         job.setTechnician(tech); job.setAmountPaid(req.amountPaid() == null ? BigDecimal.ZERO : req.amountPaid());

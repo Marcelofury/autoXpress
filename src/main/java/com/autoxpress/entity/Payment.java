@@ -25,9 +25,6 @@ public class Payment {
     @Column(length = 20)
     private String method = "CASH";
 
-    @Column(length = 60)
-    private String reference;
-
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "received_by")
     private User receivedBy;
@@ -76,14 +73,6 @@ public class Payment {
 
     public void setMethod(String method) {
         this.method = method;
-    }
-
-    public String getReference() {
-        return reference;
-    }
-
-    public void setReference(String reference) {
-        this.reference = reference;
     }
 
     public User getReceivedBy() {

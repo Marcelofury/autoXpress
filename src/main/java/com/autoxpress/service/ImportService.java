@@ -54,15 +54,8 @@ public class ImportService {
             item.setUnitCostUgx(unitCostUgx); item.setResalePriceUgx(line.resalePriceUgx());
             itemRepo.save(item);
 
-            BigDecimal oldQty = BigDecimal.valueOf(inv.getQuantityOnHand());
-            BigDecimal newQty = BigDecimal.valueOf(line.quantity());
-            BigDecimal oldTotal = oldQty.multiply(inv.getAvgCostUgx() == null ? BigDecimal.ZERO : inv.getAvgCostUgx());
-            BigDecimal newTotal = newQty.multiply(unitCostUgx);
-            BigDecimal denom = oldQty.add(newQty);
-            BigDecimal newAvg = denom.compareTo(BigDecimal.ZERO) == 0 ? unitCostUgx : oldTotal.add(newTotal).divide(denom, 2, RoundingMode.HALF_UP);
-
             inv.setQuantityOnHand(inv.getQuantityOnHand() + line.quantity());
-            inv.setAvgCostUgx(newAvg); inv.setLastUpdated(LocalDateTime.now());
+            inv.setLastUpdated(LocalDateTime.now());
             inventoryRepo.save(inv);
             product.setResalePrice(line.resalePriceUgx());
             productRepo.save(product);

@@ -1,3 +1,5 @@
+package com.autoxpress.controller;
+
 import com.autoxpress.dto.LoginRequest;
 import com.autoxpress.service.AuthService;
 import org.springframework.http.ResponseEntity;
