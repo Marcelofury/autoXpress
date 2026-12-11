@@ -16,6 +16,10 @@ public class Category {
     @Column(length = 200)
     private String description;
 
+    public Category() {
+
+    }
+
     // I set the getters and setters to make these fields accessible
     public Integer getCategoryId(){
         return categoryId;
