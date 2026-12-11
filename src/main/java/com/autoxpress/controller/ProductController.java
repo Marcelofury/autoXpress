@@ -15,4 +15,4 @@ public class ProductController {
     public ResponseEntity<?> list(@RequestParam(required = false) String q) { return ResponseEntity.ok(productService.list(q)); }
 
     @PostMapping
-    public ResponseEntity<?> create(@RequestBody ProductRequest request) { return ResponseEntity.ok(productService.create(request)); }
+    public ResponseEntity<?> create(@RequestBody ProductRequest request) { return ResponseEntity.ok(productService.create(request)); }}
