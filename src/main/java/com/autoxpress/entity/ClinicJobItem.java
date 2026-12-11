@@ -1,3 +1,5 @@
+package com.autoxpress.entity;
+
 import com.autoxpress.entity.ClinicJob;
 import com.autoxpress.entity.Product;
 import jakarta.persistence.*;
